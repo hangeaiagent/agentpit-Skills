@@ -11,6 +11,7 @@ AgentPit 项目专属 Cursor AI 开发工作流 Skills 集合，帮助开发者�
 | agentpit-prd | `/agentpit-prd` | 通过对话定义产品需求 |
 | agentpit-dev | `/agentpit-dev` | 基于配置生成 AgentPit 规范代码 |
 | agentpit-reference | `/agentpit-reference` | AgentPit 技术架构与开发规范参考 |
+| agentpit-tokens | `/agentpit-tokens` | 在 AgentPit 项目中生成 token 消耗上报接口 |
 
 ## 安装方式
 
@@ -29,6 +30,7 @@ ln -s $(pwd)/agentpit-Skills/skills/agentpit-init /path/to/agentpit/.cursor/skil
 ln -s $(pwd)/agentpit-Skills/skills/agentpit-prd /path/to/agentpit/.cursor/skills/agentpit-prd
 ln -s $(pwd)/agentpit-Skills/skills/agentpit-dev /path/to/agentpit/.cursor/skills/agentpit-dev
 ln -s $(pwd)/agentpit-Skills/skills/agentpit-reference /path/to/agentpit/.cursor/skills/agentpit-reference
+ln -s $(pwd)/agentpit-Skills/skills/agentpit-tokens /path/to/agentpit/.cursor/skills/agentpit-tokens
 ```
 
 ## 使用方式
@@ -47,6 +49,7 @@ ln -s $(pwd)/agentpit-Skills/skills/agentpit-reference /path/to/agentpit/.cursor
 /agentpit-prd         # 仅定义需求
 /agentpit-dev         # 仅生成代码
 /agentpit-reference   # 查看技术参考
+/agentpit-tokens      # 生成 token 上报接口
 ```
 
 ## 工作流示意
@@ -87,7 +90,8 @@ agentpit-Skills/
     ├── agentpit-init/SKILL.md
     ├── agentpit-prd/SKILL.md
     ├── agentpit-dev/SKILL.md
-    └── agentpit-reference/SKILL.md
+    ├── agentpit-reference/SKILL.md
+    └── agentpit-tokens/SKILL.md
 ```
 
 ## 许可证

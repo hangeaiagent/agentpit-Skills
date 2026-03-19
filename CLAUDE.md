@@ -15,6 +15,7 @@
 | `/agentpit-dev` | 仅执行代码生成 |
 | `/agentpit-dev --quick` | 跳过 PRD 检查直接生成 |
 | `/agentpit-reference` | 查看技术参考文档 |
+| `/agentpit-tokens` | 生成 token 消耗上报接口 |
 
 ## 安装到 AgentPit 项目
 
@@ -47,5 +48,6 @@ skills/
 ├── agentpit-init/SKILL.md
 ├── agentpit-prd/SKILL.md
 ├── agentpit-dev/SKILL.md
-└── agentpit-reference/SKILL.md
+├── agentpit-reference/SKILL.md
+└── agentpit-tokens/SKILL.md
 ```
