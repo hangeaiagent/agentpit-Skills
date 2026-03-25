@@ -16,6 +16,7 @@
 | `/agentpit-dev --quick` | 跳过 PRD 检查直接生成 |
 | `/agentpit-reference` | 查看技术参考文档 |
 | `/agentpit-tokens` | 生成 token 消耗上报接口 |
+| `/agentpit-sso` | 生成 SSO 自动单点登录功能 |
 
 ## 安装到 AgentPit 项目
 
@@ -49,5 +50,6 @@ skills/
 ├── agentpit-prd/SKILL.md
 ├── agentpit-dev/SKILL.md
 ├── agentpit-reference/SKILL.md
-└── agentpit-tokens/SKILL.md
+├── agentpit-tokens/SKILL.md
+└── agentpit-sso/SKILL.md
 ```
