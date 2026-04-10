@@ -17,6 +17,7 @@
 | `/agentpit-reference` | 查看技术参考文档 |
 | `/agentpit-tokens` | 生成 token 消耗上报接口 |
 | `/agentpit-sso` | 生成 SSO 自动单点登录功能 |
+| `/agentpit-deploy` | 自动化部署向导（克隆 → 服务器 → 子域名 → 注册 → 包装部署） |
 
 ## 安装到 AgentPit 项目
 
@@ -51,5 +52,6 @@ skills/
 ├── agentpit-dev/SKILL.md
 ├── agentpit-reference/SKILL.md
 ├── agentpit-tokens/SKILL.md
-└── agentpit-sso/SKILL.md
+├── agentpit-sso/SKILL.md
+└── agentpit-deploy/SKILL.md
 ```
